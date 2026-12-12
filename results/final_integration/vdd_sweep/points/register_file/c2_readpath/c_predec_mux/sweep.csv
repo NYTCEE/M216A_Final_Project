@@ -1,0 +1,10 @@
+module,candidate,vdd,k,syn_period_ps,timing,slack_ps,data_path_ps,area_um2,cells,seq_cells,int_uW,sw_uW,leak_uW,total_nom_uW,dyn_scale,leak_scale,dyn_mod_uW,leak_mod_uW,total_mod_uW,gls_top,vcd_flop_annot_pct
+register_file,c2_readpath/c_predec_mux,0.80,1.000,600.0,MET,446,124,433.382,502,273,1237.620,149.887,13.570,1401.070,1.000,1.000,1387.5,13.57,1401.1,PASS,100.00
+register_file,c2_readpath/c_predec_mux,0.75,1.122,536.9,MET,382,124,433.382,502,273,1237.620,149.887,13.570,1401.070,0.879,0.873,1219.5,11.85,1231.3,PASS,100.00
+register_file,c2_readpath/c_predec_mux,0.70,1.288,470.2,MET,316,124,433.382,502,273,1237.620,149.887,13.570,1401.070,0.766,0.759,1062.3,10.31,1072.6,PASS,100.00
+register_file,c2_readpath/c_predec_mux,0.65,1.527,399.9,MET,246,124,433.382,502,273,1237.570,149.886,13.557,1401.010,0.660,0.657,915.9,8.91,924.8,PASS,100.00
+register_file,c2_readpath/c_predec_mux,0.60,1.897,325.7,MET,171,124,433.382,502,273,1237.570,149.886,13.557,1401.010,0.562,0.565,780.4,7.66,788.1,PASS,100.00
+register_file,c2_readpath/c_predec_mux,0.55,2.476,254.3,MET,100,124,433.382,502,273,1237.620,149.887,13.570,1401.070,0.473,0.483,655.8,6.55,662.4,PASS,100.00
+register_file,c2_readpath/c_predec_mux,0.50,3.578,182.1,MET,24,128,433.382,502,273,1237.680,149.912,13.493,1401.080,0.391,0.409,542.0,5.51,547.5,PASS,100.00
+register_file,c2_readpath/c_predec_mux,0.45,5.813,119.8,MET,0,89,435.041,508,273,1243.330,149.965,14.091,1407.390,0.316,0.342,440.8,4.82,445.7,PASS,100.00
+register_file,c2_readpath/c_predec_mux,0.40,11.435,70.7,VIOLATED,-12,50,602.018,1104,273,1322.290,170.264,23.436,1515.990,0.250,0.283,373.1,6.63,379.8,PASS,76.92

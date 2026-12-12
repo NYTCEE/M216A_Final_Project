@@ -1,0 +1,3 @@
+rtl register_file_tb PASS
+rtl Project_Top_tb PASS
+rtl Project_Top_tb_power PASS

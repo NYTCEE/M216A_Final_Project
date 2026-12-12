@@ -1,0 +1,14 @@
+rtl adder_64_tb PASS
+rtl ALU_tb PASS
+rtl register_file_tb PASS
+rtl fifo_tb PASS
+rtl dispatcher_tb PASS
+rtl power_controller_tb PASS
+rtl Project_Top_tb PASS
+rtl alu_fu_tb PASS
+rtl adder_fu_tb PASS
+rtl Project_Top_tb_power PASS
+gate_zero func PASS timing_checks=0
+gate_zero power PASS timing_checks=0
+gate_sdf func PASS timing_checks=0
+gate_sdf power PASS timing_checks=0

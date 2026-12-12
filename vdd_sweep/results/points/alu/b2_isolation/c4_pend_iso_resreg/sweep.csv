@@ -1,0 +1,8 @@
+module,candidate,vdd,k,syn_period_ps,timing,slack_ps,data_path_ps,area_um2,cells,seq_cells,int_uW,sw_uW,leak_uW,total_nom_uW,dyn_scale,leak_scale,dyn_mod_uW,leak_mod_uW,total_mod_uW,gls_top,vcd_flop_annot_pct
+alu,b2_isolation/c4_pend_iso_resreg,0.80,1.000,600.0,MET,186,392,130.429,260,18,86.294,14.200,4.730,105.224,1.000,1.000,100.5,4.73,105.2,PASS,100.00
+alu,b2_isolation/c4_pend_iso_resreg,0.75,1.122,536.9,MET,123,392,130.429,260,18,86.294,14.200,4.730,105.224,0.879,0.873,88.3,4.13,92.5,PASS,100.00
+alu,b2_isolation/c4_pend_iso_resreg,0.70,1.288,470.2,MET,57,392,130.429,260,18,86.294,14.200,4.730,105.224,0.766,0.759,76.9,3.59,80.5,PASS,100.00
+alu,b2_isolation/c4_pend_iso_resreg,0.65,1.527,399.9,MET,2,366,133.177,273,18,86.709,14.344,4.747,105.800,0.660,0.657,66.7,3.12,69.8,PASS,100.00
+alu,b2_isolation/c4_pend_iso_resreg,0.60,1.897,325.7,MET,1,293,136.961,310,18,86.308,14.385,4.735,105.429,0.562,0.565,56.6,2.68,59.3,PASS,100.00
+alu,b2_isolation/c4_pend_iso_resreg,0.55,2.476,254.3,MET,0,223,167.080,442,18,87.405,15.743,6.536,109.684,0.473,0.483,48.8,3.15,51.9,PASS,94.44
+alu,b2_isolation/c4_pend_iso_resreg,0.50,3.578,182.1,VIOLATED,-28,179,234.213,747,18,88.000,17.460,10.072,115.532,0.391,0.409,41.2,4.12,45.3,PASS,94.44

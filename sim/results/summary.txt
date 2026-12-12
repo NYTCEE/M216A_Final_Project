@@ -1,0 +1,20 @@
+baseline   adder_64_tb            PASS
+baseline   ALU_tb                 PASS
+baseline   register_file_tb       PASS
+baseline   fifo_tb                PASS
+baseline   dispatcher_tb          PASS
+baseline   power_controller_tb    PASS
+baseline   Project_Top_tb         PASS
+baseline   alu_fu_tb              PASS
+baseline   adder_fu_tb            PASS
+baseline   Project_Top_tb_power   PASS
+optimized  adder_64_tb            PASS
+optimized  ALU_tb                 N/A (ALU.v not in optimized design)
+optimized  register_file_tb       PASS
+optimized  fifo_tb                PASS
+optimized  dispatcher_tb          PASS
+optimized  power_controller_tb    PASS
+optimized  Project_Top_tb         PASS
+optimized  alu_fu_tb              PASS
+optimized  adder_fu_tb            PASS
+optimized  Project_Top_tb_power   PASS

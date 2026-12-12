@@ -1,0 +1,10 @@
+module,candidate,vdd,k,syn_period_ps,timing,slack_ps,data_path_ps,area_um2,cells,seq_cells,int_uW,sw_uW,leak_uW,total_nom_uW,dyn_scale,leak_scale,dyn_mod_uW,leak_mod_uW,total_mod_uW,gls_top,vcd_flop_annot_pct
+adder,a3_lowpower/D_noinreg_behav,0.80,1.000,600.0,MET,1,560,180.611,417,67,319.083,53.737,7.773,380.594,1.000,1.000,372.8,7.77,380.6,PASS,100.00
+adder,a3_lowpower/D_noinreg_behav,0.75,1.122,536.9,MET,100,397,189.320,464,67,319.787,55.270,8.117,383.173,0.879,0.873,329.6,7.09,336.7,PASS,100.00
+adder,a3_lowpower/D_noinreg_behav,0.70,1.288,470.2,MET,34,397,189.320,464,67,319.787,55.270,8.117,383.173,0.766,0.759,287.2,6.16,293.3,PASS,100.00
+adder,a3_lowpower/D_noinreg_behav,0.65,1.527,399.9,MET,0,360,188.698,457,67,319.754,55.125,8.228,383.106,0.660,0.657,247.5,5.41,252.9,PASS,100.00
+adder,a3_lowpower/D_noinreg_behav,0.60,1.897,325.7,MET,1,286,195.385,493,67,320.930,56.101,8.561,385.592,0.562,0.565,212.1,4.84,216.9,PASS,100.00
+adder,a3_lowpower/D_noinreg_behav,0.55,2.476,254.3,MET,2,213,196.785,499,67,320.994,56.265,8.552,385.811,0.473,0.483,178.3,4.13,182.4,PASS,100.00
+adder,a3_lowpower/D_noinreg_behav,0.50,3.578,182.1,MET,0,142,197.303,505,67,320.924,56.369,8.438,385.731,0.391,0.409,147.4,3.45,150.8,PASS,100.00
+adder,a3_lowpower/D_noinreg_behav,0.45,5.813,119.8,MET,0,83,283.150,716,67,334.861,80.546,13.147,428.553,0.316,0.342,131.4,4.50,135.9,PASS,100.00
+adder,a3_lowpower/D_noinreg_behav,0.40,11.435,70.7,VIOLATED,-41,74,382.476,858,67,352.806,87.123,19.328,459.257,0.250,0.283,110.0,5.46,115.4,PASS,100.00

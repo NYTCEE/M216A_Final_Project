@@ -1,0 +1,8 @@
+module,candidate,vdd,k,syn_period_ps,timing,slack_ps,data_path_ps,area_um2,cells,seq_cells,int_uW,sw_uW,leak_uW,total_nom_uW,dyn_scale,leak_scale,dyn_mod_uW,leak_mod_uW,total_mod_uW,gls_top,vcd_flop_annot_pct
+alu,b4_combined/c1_shared_pending,0.80,1.000,600.0,MET,187,391,129.393,256,18,86.150,13.906,4.736,104.792,1.000,1.000,100.1,4.74,104.8,PASS,100.00
+alu,b4_combined/c1_shared_pending,0.75,1.122,536.9,MET,124,391,129.393,256,18,86.150,13.906,4.736,104.792,0.879,0.873,87.9,4.14,92.1,PASS,100.00
+alu,b4_combined/c1_shared_pending,0.70,1.288,470.2,MET,57,391,129.393,256,18,86.150,13.906,4.736,104.792,0.766,0.759,76.6,3.60,80.2,PASS,100.00
+alu,b4_combined/c1_shared_pending,0.65,1.527,399.9,MET,0,378,131.000,267,18,86.218,13.951,4.702,104.871,0.660,0.657,66.1,3.09,69.2,PASS,100.00
+alu,b4_combined/c1_shared_pending,0.60,1.897,325.7,MET,1,293,136.339,305,18,86.590,14.302,4.686,105.578,0.562,0.565,56.8,2.65,59.4,PASS,100.00
+alu,b4_combined/c1_shared_pending,0.55,2.476,254.3,MET,0,223,160.911,420,18,87.289,15.368,6.317,108.974,0.473,0.483,48.5,3.05,51.6,PASS,94.44
+alu,b4_combined/c1_shared_pending,0.50,3.578,182.1,VIOLATED,-22,173,234.680,748,18,88.605,16.986,10.026,115.617,0.391,0.409,41.2,4.10,45.3,PASS,94.44

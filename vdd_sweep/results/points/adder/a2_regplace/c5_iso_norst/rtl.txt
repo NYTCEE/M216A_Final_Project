@@ -1,0 +1,4 @@
+rtl adder_64_tb PASS
+rtl Project_Top_tb PASS
+rtl Project_Top_tb_power PASS
+info adder_fu_tb PASS

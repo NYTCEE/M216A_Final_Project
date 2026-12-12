@@ -1,0 +1,9 @@
+module,candidate,vdd,k,syn_period_ps,timing,slack_ps,data_path_ps,area_um2,cells,seq_cells,int_uW,sw_uW,leak_uW,total_nom_uW,dyn_scale,leak_scale,dyn_mod_uW,leak_mod_uW,total_mod_uW,gls_top,vcd_flop_annot_pct
+adder,a2_regplace/c2_outreg_norst,0.80,1.000,600.0,MET,264,296,197.770,403,67,320.977,53.078,8.759,382.813,1.000,1.000,374.1,8.76,382.8,PASS,100.00
+adder,a2_regplace/c2_outreg_norst,0.75,1.122,536.9,MET,201,296,197.770,403,67,320.977,53.078,8.759,382.813,0.879,0.873,328.8,7.65,336.4,PASS,100.00
+adder,a2_regplace/c2_outreg_norst,0.70,1.288,470.2,MET,135,296,197.770,403,67,320.977,53.078,8.759,382.813,0.766,0.759,286.4,6.65,293.0,PASS,100.00
+adder,a2_regplace/c2_outreg_norst,0.65,1.527,399.9,MET,64,296,197.770,403,67,320.977,53.078,8.759,382.813,0.660,0.657,246.9,5.76,252.7,PASS,100.00
+adder,a2_regplace/c2_outreg_norst,0.60,1.897,325.7,MET,0,286,198.806,412,67,321.124,53.183,8.789,383.096,0.562,0.565,210.5,4.97,215.5,PASS,100.00
+adder,a2_regplace/c2_outreg_norst,0.55,2.476,254.3,MET,6,208,201.191,422,67,321.518,53.515,8.889,383.922,0.473,0.483,177.3,4.29,181.6,PASS,100.00
+adder,a2_regplace/c2_outreg_norst,0.50,3.578,182.1,MET,0,143,205.338,438,67,326.064,55.248,9.122,390.434,0.391,0.409,149.0,3.73,152.7,PASS,100.00
+adder,a2_regplace/c2_outreg_norst,0.45,5.813,119.8,VIOLATED,-2,85,377.914,835,67,359.602,93.664,19.260,472.526,0.316,0.342,143.4,6.59,150.0,PASS,100.00

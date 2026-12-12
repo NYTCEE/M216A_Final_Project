@@ -1,0 +1,4 @@
+rtl ALU_tb PASS
+rtl Project_Top_tb PASS
+rtl Project_Top_tb_power PASS
+info alu_fu_tb PASS

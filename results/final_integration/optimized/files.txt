@@ -1,0 +1,8 @@
+opt_adder/opt_adder_64.v
+opt_adder/opt_adder_fu.v
+opt_alu/opt_alu_fu.v
+register_file/register_file.v
+fifo/fifo.v
+dispatcher/dispatcher.v
+power_controller/power_controller.v
+Project_Top/Project_Top.v
